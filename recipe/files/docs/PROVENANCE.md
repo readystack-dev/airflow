@@ -1,4 +1,4 @@
-# Provenance — Apache Airflow (`3.4.0-CE-ubuntu24.04-r4`)
+# Provenance — Apache Airflow (`3.4.0-CE-ubuntu24.04-r5`)
 
 Every item below is copied from a record in this archive; the record is named in brackets.
 
@@ -14,18 +14,18 @@ Every item below is copied from a record in this archive; the record is named in
 
 - Method: `source-rebuild-python`; base image `scratch + a chiselled Ubuntu 24.04 runtime (vendored/chisel/slices.txt, packages.tsv)`
 - Compiled with `--network=none` from the vendored upstream release artifact, dependencies and base images; BuildKit pinned to `moby/buildkit:v0.31.2` (shipped in `toolchain/`).
-- SOURCE_DATE_EPOCH: `1795644287` [`SOURCE_DATE_EPOCH.txt`]
+- SOURCE_DATE_EPOCH: `1796190569` [`SOURCE_DATE_EPOCH.txt`]
 - Frozen inputs: [`docs/provenance/FREEZE_MANIFEST.json`], build recipe: [`docs/provenance/BUILD_RECIPE.json`].
 
 ## Output
 
-- Published image: `readystack/airflow:3.4.0-CE-ubuntu24.04-r4` — index digest `sha256:d106ae5c556c4f4fe54b3a3714f395143699b433000ba1c4609e6b4c4088f59f` [`docs/provenance/LOCKED_DIGEST.txt`]
-- linux/amd64 image digest `sha256:322cab41ac2503ec78026c829f78662cd5c690367bda4a5c7d1b3ddc71d7371c` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
+- Published image: `readystack/airflow:3.4.0-CE-ubuntu24.04-r5` — index digest `sha256:0e1e4c0d656b11edd098b58fdc2c1841e9eeecbdaed45edf04a0b8e561e51073` [`docs/provenance/LOCKED_DIGEST.txt`]
+- linux/amd64 image digest `sha256:586c5d8d5b351858108be63968cbca3bf9dcffbe989322c4e09bfda7db7b80ed` — reproduced from this archive before publishing [`docs/provenance/REPRO_VERIFICATION.json`].
 
 ## Attestations and signature
 
 - SBOM + SLSA provenance attached to the image: attached: an SPDX SBOM and SLSA v1 provenance [`docs/provenance/SCOUT_VERDICT.json`]
-- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/airflow:3.4.0-CE-ubuntu24.04-r4`
+- cosign signature by the ReadyStack release key: verified before publishing. Check it: `cosign verify --key https://readystack.dev/keys/cosign.pub readystack/airflow:3.4.0-CE-ubuntu24.04-r5`
 
 ## Pinned inputs, and why
 
@@ -33,5 +33,5 @@ Every item below is copied from a record in this archive; the record is named in
 
 ## Build trail
 
-- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-airflow-3.4.0-CE-ubuntu24.04-r4.trail.json`, published beside this archive and signed with the release key (`ReadyStack-airflow-3.4.0-CE-ubuntu24.04-r4.trail.json.sigstore`), and readable at https://readystack.dev/products/airflow/trail/3.4.0-CE-ubuntu24.04-r4.
+- How this release passed through the ReadyStack harness, record by record (every chain, drive, stage, review round, defect and check, each naming the record it is copied from): `ReadyStack-airflow-3.4.0-CE-ubuntu24.04-r5.trail.json`, published beside this archive and signed with the release key (`ReadyStack-airflow-3.4.0-CE-ubuntu24.04-r5.trail.json.sigstore`), and readable at https://readystack.dev/products/airflow/trail/3.4.0-CE-ubuntu24.04-r5.
 

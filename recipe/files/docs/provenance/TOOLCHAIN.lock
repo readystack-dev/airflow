@@ -7,7 +7,7 @@
     }
   ],
   "build_method": "source-rebuild-python",
-  "chain_id": 1274,
+  "chain_id": 1340,
   "dep_bumps": [
     {
       "module": "dnspython",
@@ -18,12 +18,12 @@
   "expected_residuals": [],
   "images": [
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "builder"
     },
     {
-      "digest": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+      "digest": "sha256:261d8cb462e9e7dba34577fd5e443220b1d9cc650157958bbab4523a5c5124e2",
       "ref": "ubuntu:24.04",
       "role": "base"
     }
@@ -76,9 +76,9 @@
     "python_version": "3.13",
     "ref": "3.4.0",
     "repo": "https://github.com/apache/airflow",
-    "source_date_epoch": 1795644287,
+    "source_date_epoch": 1796190569,
     "source_date_epoch_basis": "release-cut",
-    "source_date_epoch_provenance": "the time release 3.4.0-CE-ubuntu24.04-r4 was cut (2026-11-25T22:04:47Z), by scripts/rerelease-agenda.py: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 619a787ac81e, dated 2026-11-05T06:43:27Z (source.commit_epoch)."
+    "source_date_epoch_provenance": "the time release 3.4.0-CE-ubuntu24.04-r5 was cut (2026-12-02T05:49:29Z), by scripts/retarget.py --rev-bump: ReadyStack dates an image by when its release was packaged (owner 2026-11-10), recorded here once and used by every rebuild of the release; it builds upstream commit 619a787ac81e, dated 2026-11-05T06:43:27Z (source.commit_epoch)."
   },
   "version": "3.4.0"
 }
