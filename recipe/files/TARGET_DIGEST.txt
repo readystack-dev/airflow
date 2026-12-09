@@ -1,6 +1,6 @@
-image_manifest_digest=sha256:dffb8d850887b49e5ec02bb34f584e19e8141bacd517129ffbd0adadb07a26eb
-config_digest=sha256:0bbe24121f8ab64eb43913cf558e47a58c65c4197ce8b03f870bcb9ff19f3c21
-tag=readystack/airflow:3.4.0-CE-ubuntu24.04-r6
+image_manifest_digest=sha256:5b532d4de437a6cc370abdbaefd71ef10d7a053415735e2f6db5204f72188355
+config_digest=sha256:82f2320ed012725ff82c84bef34862411dc0068bcd66f31b562f5c183b94dbc8
+tag=readystack/airflow:3.4.0-CE-ubuntu24.04-r7
 probe_port=8080
 probe_path=/api/v2/monitor/health
 probe_timeout=180

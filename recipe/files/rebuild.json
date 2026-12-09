@@ -21,8 +21,8 @@
     "context": ".",
     "dockerfile": "Dockerfile.offline.pinned",
     "mtime_policy": "clamp",
-    "source_date_epoch": 1796335221,
-    "tree_hash": "sha256:acaf039cb2c535d812de9d6e73be97f12aede3f36c92097227db796d0adf3c53"
+    "source_date_epoch": 1796781651,
+    "tree_hash": "sha256:27739a5c008f5a349a2fb9aab81d7758b050a2fef19836f9eceecbb3ddb4e1fd"
   },
   "probe": {
     "http_path": "/api/v2/monitor/health",
@@ -31,8 +31,8 @@
   },
   "schema": "readystack-rebuild-bundle/v0.1",
   "subject": {
-    "config_digest": "sha256:0bbe24121f8ab64eb43913cf558e47a58c65c4197ce8b03f870bcb9ff19f3c21",
-    "image_manifest_digest": "sha256:dffb8d850887b49e5ec02bb34f584e19e8141bacd517129ffbd0adadb07a26eb",
-    "name": "docker.io/readystack/airflow:3.4.0-CE-ubuntu24.04-r6"
+    "config_digest": "sha256:82f2320ed012725ff82c84bef34862411dc0068bcd66f31b562f5c183b94dbc8",
+    "image_manifest_digest": "sha256:5b532d4de437a6cc370abdbaefd71ef10d7a053415735e2f6db5204f72188355",
+    "name": "docker.io/readystack/airflow:3.4.0-CE-ubuntu24.04-r7"
   }
 }
